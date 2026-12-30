@@ -6204,6 +6204,7 @@ SUBDIR+=	wjelement
 SUBDIR+=	wl-snapshot
 SUBDIR+=	wla-dx
 SUBDIR+=	wla-dx-git
+SUBDIR+=	wlist
 SUBDIR+=	wmbattery
 SUBDIR+=	wmc2d
 SUBDIR+=	wmii-devel
