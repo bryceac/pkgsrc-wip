@@ -2006,6 +2006,7 @@ SUBDIR+=	kubepug
 SUBDIR+=	kubeval
 SUBDIR+=	kuickshow
 SUBDIR+=	kup
+SUBDIR+=	kurama
 SUBDIR+=	kustomize
 SUBDIR+=	kvirc
 SUBDIR+=	kyototycoon
