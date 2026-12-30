@@ -1,0 +1,23 @@
+TODO: Adjust the following lines from README.md
+
+# wlist
+
+**Author:** Bryce Campbell
+
+**License:** See LICENSE
+
+**Description:** CLI program written in Rust that can be used to create wishlist in HTML.
+
+**Version:** 0.3.3
+
+## Notes
+
+This project has been tested on macOS 26, but should work on other platforms. 
+
+It compiles fine on Rust 1.93, but it is unknown if it will compile any earlier, as dependencies might require at least 1.88.
+
+### Version History
+
+<dl>
+<dt style="font-weight:bold">0.1.0</dt>
+...

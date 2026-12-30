@@ -1,0 +1,9 @@
+@comment $NetBSD$
+bin/wlist
+man/man1/wlist-add.1
+man/man1/wlist-delete.1
+man/man1/wlist-export.1
+man/man1/wlist-import.1
+man/man1/wlist-show.1
+man/man1/wlist-update.1
+man/man1/wlist.1
